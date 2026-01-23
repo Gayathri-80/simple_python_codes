@@ -182,9 +182,3 @@ After completing this project, you will understand:
 * Improve user input validation
 * Convert examples into menu-driven programs
 * Add UML diagrams
-
----
-
-
-
-Just tell me 😊
