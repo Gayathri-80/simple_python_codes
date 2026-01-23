@@ -126,59 +126,158 @@ These programs are ideal for **students learning Python OOP**, **lab experiments
 
 * Uses **multiple inheritance**.
 * Combines digit count and digit sum logic.
-* Checks if a number satisfies a custom condition.
+* Checks if a number satisfies a custom condition
 
-**Concepts Covered:**
 
-* Multiple inheritance
-* Method reuse
-* Logical computation
 
----
 
-## 🛠️ Technologies Used
+# Sliding Window Algorithms in Python
 
-* **Language:** Python 3
-* **Concepts:** OOP (Object-Oriented Programming)
+This repository contains multiple Python programs that demonstrate **Sliding Window technique** on arrays and strings. These programs solve common algorithmic problems such as:
 
----
+* Finding the **first positive element** in every window
+* Calculating **sum of elements** in k-sized subarrays
+* Counting **distinct characters** in every substring of size k
+* Finding the **maximum element** in every window of size k
 
-## ▶️ How to Run
+These programs are useful for **Data Structures & Algorithms (DSA)** practice and interview preparation.
 
-1. Ensure Python 3 is installed.
-2. Open terminal or command prompt.
-3. Run any file using:
 
-```bash
-python filename.py
-```
 
----
 
-## 🎯 Learning Outcomes
+### First Positive Element in Every Window
 
-After completing this project, you will understand:
+* Uses a **queue-based sliding window approach**
+* Prints the **first positive number** in every window of size `k`
+* Prints `0` if no positive number exists in a window
 
-* How OOP works in Python
-* Difference between class and instance variables
-* Types of inheritance
-* Abstraction and polymorphism
-* Python method behavior
+**Example:**
 
----
+```text
+Input: [70, -74, 106, -86, 108, -68], k = 3
+Output: 70 106 106 ...
 
-## 📌 Suitable For
 
-* Python Lab Programs
-* B.Tech / Diploma Students
-* Beginners in OOP
-* Interview practice
+
+
+
+
+###  Sum of Elements in Every K-Sized Subarray (Brute Force)
+
+* Uses **nested loops**
+* Calculates the **sum of each subarray of size k**
+* Less efficient compared to optimized sliding window
 
 ---
 
-## ✨ Future Enhancements
 
-* Add exception handling
-* Improve user input validation
-* Convert examples into menu-driven programs
-* Add UML diagrams
+
+
+###  Number of Distinct Characters in Every Substring
+
+📌 All three files implement the **same logic**.
+
+* Uses **dictionary (hash map)** to track frequency
+* Applies **sliding window** on a string
+* Prints the **count of distinct characters** in each substring of size `k`
+
+**Example:**
+
+```text
+Input: aabcdaabbc, k = 3
+Output: 2 3 3 2 2 2 2 2
+
+
+
+
+###  **Maximum Element in Every Window**
+
+📌 Both files contain the **same implementation**.
+
+* Uses a **deque (queue) technique**
+* Maintains elements in decreasing order
+* Efficient **O(n)** solution for maximum in sliding window
+
+**Example:**
+
+```text
+Input: [70, 74, 106, 86, 108, 68], k = 3
+Output: 106 106 108 ...
+
+
+***Table of Contents***
+
+Searching Algorithms
+
+Sliding Window Problems
+
+Data Structures
+
+Searching Algorithms
+1. Linear Search
+
+Description: Iterates through a list of integers to find a specific key.
+
+Features:
+
+Accepts comma-separated input.
+
+Returns the index of the key if found, or a "not present" message.
+
+Files: Contains three identical implementations of the linear search logic.
+
+2. Binary Search (Descending Order)
+
+Description: Implements the Binary Search algorithm specifically for arrays sorted in descending order.
+
+Time Complexity: O(log n)
+
+Logic:
+
+If mid < key: Checks the left half (since the array is descending, larger numbers are on the left).
+
+If mid > key: Checks the right half.
+
+3. Find Missing Element (Sorted Array)
+
+Description: Finds the missing integer in a sequence of sorted numbers (e.g., 1, 2, 4, 5 -> Missing: 3).
+
+Technique: Implements an optimized approach using Binary Search logic to find the missing element in O(log n) time, contrasting it with a commented-out O(n) linear approach.
+
+4. Count Ones in Binary Array
+
+Description: Counts the number of 1s in a binary array that is sorted in descending order (e.g., [1, 1, 1, 0, 0]).
+
+Technique: Uses Binary Search to find the transition point between 1 and 0 to determine the count efficiently.
+
+Sliding Window Problems
+1. Sliding Window Minimum
+
+Description: Finds the minimum element within a sliding window of size k moving across an array.
+
+Logic: Uses a deque-like structure to maintain indices/values of potential minimums, ensuring efficient retrieval of the minimum for every window position.
+
+2. Max Distinct Elements in Window
+
+Description: Analysis of a string to find a substring of fixed length k that contains the highest number of distinct characters.
+
+Logic: Uses a dictionary (hash map) to track character frequency within the current window and updates the result whenever the window shifts.
+
+Data Structures
+1. Queue Implementation (Menu Driven)
+
+Description: A console-based menu program to simulate Queue operations.
+
+Operations Supported:
+
+Enqueue (Add element)
+
+Dequeue (Remove element)
+
+Peek (View front element)
+
+Check if Empty
+
+Display all elements
+
+Note: The script uses Python lists to simulate FIFO (First-In-First-Out) behavior.
